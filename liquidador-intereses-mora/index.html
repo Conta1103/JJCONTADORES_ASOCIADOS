@@ -149,12 +149,12 @@
 
     <div class="contenedor liq-anexos">
       <details id="tasas" class="liq-desplegable">
-        <summary>Tabla de tasas de usura (octubre 2014 – noviembre 2026)</summary>
+        <summary>Tabla de tasas de usura (octubre de 2014 – diciembre de 2026)</summary>
         <div class="liq-desplegable-cuerpo">
-          <p class="liq-nota">Tasa efectiva anual certificada por la Superfinanciera para crédito de consumo y ordinario. Si necesita un mes que aún no aparece, agréguelo aquí; queda guardado en este navegador.</p>
+          <p class="liq-nota">Tasa efectiva anual certificada por la Superfinanciera para crédito de consumo y ordinario. Si necesita un mes que aún no aparece, agréguelo aquí; queda guardado en este navegador. Mientras tanto, el liquidador usa provisionalmente la última tasa certificada y lo avisa.</p>
           <div class="liq-fila">
             <label class="liq-campo" for="t-mes">Mes<input type="month" id="t-mes"></label>
-            <label class="liq-campo" for="t-usura">Tasa de usura (%)<input type="text" inputmode="decimal" id="t-usura" class="num" placeholder="28,34"></label>
+            <label class="liq-campo" for="t-usura">Tasa de usura (%)<input type="text" inputmode="decimal" id="t-usura" class="num" placeholder="29,27"></label>
             <label class="liq-campo liq-campo-ancho" for="t-res">Resolución<input type="text" id="t-res" placeholder="Resolución ___ de 2026"></label>
             <button id="t-add" type="button" class="liq-boton-linea">Guardar tasa</button>
           </div>
@@ -190,6 +190,7 @@
 </footer>
 
 <script src="../js/main.js?v=4" defer></script>
-<script src="../js/liquidador-mora.js?v=1" defer></script>
+<script src="../js/tasas-usura.js?v=1" defer></script>
+<script src="../js/liquidador-mora.js?v=2" defer></script>
 </body>
 </html>

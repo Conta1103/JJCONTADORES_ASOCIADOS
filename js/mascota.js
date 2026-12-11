@@ -19,6 +19,15 @@
   ];
   // Lo que muestra la pantalla de la calculadora, en el mismo orden
   var PANTALLA = ['52.374', '52.374', '26-OCT', '1 DÍA', '26,59%', 'LUNES', 'HOLA!'];
+  // La tasa de mora se toma de js/tasas-usura.js (se actualiza sola cada mes)
+  if (window.JJ_TASA_ACTUAL) {
+    var ta = window.JJ_TASA_ACTUAL();
+    if (ta) {
+      var moraTxt = ta.mora.toLocaleString('es-CO', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      MENSAJES[4] = 'Interés de mora art. 635 en ' + ta.mes + ': <b>' + moraTxt + ' % E.A.</b>';
+      PANTALLA[4] = moraTxt + '%';
+    }
+  }
 
   var jota = document.getElementById('jota');
   var globo = document.getElementById('globo');
