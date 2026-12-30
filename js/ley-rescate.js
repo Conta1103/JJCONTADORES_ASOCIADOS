@@ -104,7 +104,7 @@
     if (!d.obligado && d.ingresos) al.push({ t: 'Con los datos ingresados no se cumple ningún supuesto de obligación del art. 592 ET. Verifique además los topes de consumos con tarjeta, compras y consignaciones bancarias, y si es responsable de IVA.' });
     $('c-alertas').innerHTML = al.map(function (x) { return '<div class="liq-alerta">' + x.t + '</div>'; }).join('');
 
-    var L = ['LEY DE RESCATE ECONÓMICO (Ley 2646 de 2026) — Efecto en renta de personas naturales', 'JJ Contadores & Asociados', 'UVT usada: ' + pesos(u) + (UVT27.definitivo ? '' : ' (propuesta DIAN, por confirmar)'), '',
+    var L = ['LEY DE RESCATE ECONÓMICO (Ley 2646 de 2026) — Efecto en renta de personas naturales', 'JJ Contadores & Asociados', 'UVT usada: ' + pesos(u) + (UVT27.definitivo ? '' : ''), '',
       'Ingresos brutos: ' + pesos(d.ingresos),
       'Renta líquida gravable vigente: ' + pesos(a.rlg) + ' | con la ley: ' + pesos(d.rlg) + ' (' + uvtTxt(d.rlgUVT) + ')',
       'Impuesto a cargo vigente: ' + pesos(M.mil(a.impuesto)),
