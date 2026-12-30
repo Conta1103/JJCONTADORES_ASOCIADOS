@@ -11,7 +11,7 @@
   var spa = !!(yo && yo.hasAttribute('data-spa'));
   var base = '/' + location.host + location.pathname;
 
-  window.goatcounter = { no_onload: true, allow_local: false };
+  window.goatcounter = { endpoint: GC + '/count', no_onload: true, allow_local: false };
 
   function contar(ruta, titulo) {
     try {
