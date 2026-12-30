@@ -1,0 +1,87 @@
+/* ==========================================================================
+   JJ Contadores & Asociados — Ley de Rescate Económico
+   Complementa css/liquidador-mora.css (liq-*) y css/styles.css
+   ========================================================================== */
+
+.rc-pila { display: grid; gap: 24px; min-width: 0; }
+.rc-pila > * { min-width: 0; }
+
+/* Portada: estado de la ley */
+.rc-estado { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px 32px; }
+.rc-estado li { display: grid; gap: 2px; padding-left: 14px; border-left: 2px solid var(--oro); }
+.rc-estado b { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--oro); }
+.rc-estado span { color: var(--texto-claro); font-size: 16px; }
+
+/* Comparativa */
+.rc-comparativa td, .rc-comparativa th { vertical-align: top; }
+.rc-comparativa td:nth-child(1) { font-weight: 600; min-width: 170px; }
+.rc-comparativa td:nth-child(2) { min-width: 170px; color: var(--texto-suave); }
+.rc-comparativa td:nth-child(3) { min-width: 240px; }
+.rc-comparativa td:nth-child(4), .rc-comparativa th:nth-child(4) { white-space: nowrap; text-align: right; }
+.rc-aviso { margin-top: 4px; }
+
+/* Campos agrupados */
+.rc-campos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 18px;
+  margin: 0;
+  padding: 18px 0 0;
+  border: 0;
+  border-top: 1px solid var(--linea);
+  min-width: 0;
+}
+.rc-campos legend {
+  padding: 0 10px 0 0;
+  font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--oro-oscuro);
+}
+.rc-campos .liq-campo { min-width: 0; }
+.rc-checks { display: grid; gap: 10px; }
+.rc-checks label { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; color: var(--texto-suave); cursor: pointer; }
+.rc-checks input { margin-top: 5px; flex: none; width: 18px; height: 18px; accent-color: var(--oro-oscuro); }
+
+/* Depuración */
+#c-tabla td:first-child { min-width: 220px; }
+#c-tabla tr.total td { font-weight: 700; border-top: 1px solid var(--negro-2); background: #FAF6EA; }
+#c-tabla tr.sub td:first-child { padding-left: 22px; color: var(--texto-suave); }
+#c-tabla td.sube { color: #7A2A1F; }
+#c-tabla td.baja { color: #2E6B3E; }
+.rc-sub { font-family: var(--fuente-titulo); font-weight: 500; font-size: 19px; margin-top: 6px; }
+
+/* Listas */
+.rc-lista { margin: 0; padding-left: 20px; display: grid; gap: 10px; font-size: 17px; max-width: 900px; }
+.rc-lista li::marker { color: var(--oro-oscuro); }
+
+/* Tarjetas de resultado */
+.rc-tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.rc-tarjeta { padding: 16px 18px; border: 1px solid var(--linea); border-top: 3px solid var(--borde-campo); background: var(--blanco); display: grid; gap: 4px; align-content: start; min-width: 0; }
+.rc-tarjeta small { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--texto-suave); }
+.rc-tarjeta strong { font-family: var(--fuente-titulo); font-weight: 500; font-size: 26px; line-height: 1.15; font-variant-numeric: tabular-nums lining-nums; }
+.rc-tarjeta span { font-size: 15px; color: var(--texto-suave); }
+.rc-tarjeta.mejor { border-top-color: var(--oro); background: #FAF6EA; }
+.rc-tarjeta.sube strong { color: #7A2A1F; }
+.rc-tarjeta.baja strong { color: #2E6B3E; }
+.rc-tarjeta.ancha { grid-column: 1 / -1; }
+
+/* Tarifas SIMPLE */
+.rc-tarifas th, .rc-tarifas td { font-size: 15px; }
+.rc-tarifas td.cambia { background: #F7F0DF; font-weight: 700; color: var(--oro-profundo); }
+.rc-tarifas td.nuevo { color: var(--texto-suave); font-style: italic; }
+.rc-tarifas tr.grupo td { background: #FAF6EA; font-weight: 700; font-size: 14px; }
+
+/* Ejemplos */
+.rc-ejemplos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+.rc-ejemplo { display: grid; gap: 12px; align-content: start; padding: 22px; border: 1px solid var(--linea); border-top: 3px solid var(--oro); background: var(--blanco); }
+.rc-ejemplo h3 { font-family: var(--fuente-titulo); font-weight: 500; font-size: 20px; line-height: 1.2; }
+.rc-ejemplo p { font-size: 16px; color: var(--texto-suave); }
+.rc-ejemplo dl { margin: 0; display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; font-size: 16px; }
+.rc-ejemplo dt { color: var(--texto-suave); }
+.rc-ejemplo dd { margin: 0; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums lining-nums; }
+.rc-ejemplo dd.sube { color: #7A2A1F; }
+.rc-ejemplo dd.baja { color: #2E6B3E; }
+.rc-ejemplo .liq-boton-linea { justify-self: start; }
+
+@media (max-width: 640px) {
+  .rc-campos { grid-template-columns: 1fr; }
+  .rc-tarjeta strong { font-size: 22px; }
+}
