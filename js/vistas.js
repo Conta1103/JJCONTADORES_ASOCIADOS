@@ -51,7 +51,7 @@
     }
     if (numero) return poner(numero);
     if (!window.fetch) return;
-    fetch(GC + '/counter/' + encodeURIComponent(base) + '.json')
+    fetch(GC + '/counter/' + encodeURIComponent(base.length > 1 ? base.replace(/\/+$/, '') : base) + '.json')
       .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
       .then(function (j) { if (j && j.count) { numero = String(j.count).replace(/\s/g, '.'); poner(numero); } })
       .catch(function () {});
