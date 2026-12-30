@@ -15,9 +15,7 @@
   /* ---------- UVT ---------- */
   var UVT = {
     2026: { valor: 52374, definitivo: true,  fuente: 'Resolución DIAN 000238 de 2025' },
-    // La DIAN publicó el proyecto el 25-nov-2026 ($55.673). Cuando se expida la resolución
-    // definitiva, ponga definitivo: true y ajuste el valor si cambia.
-    2027: { valor: 55673, definitivo: false, fuente: 'Proyecto de resolución DIAN del 25 de noviembre de 2026' }
+    2027: { valor: 55673, definitivo: true,  fuente: 'Resolución DIAN 000045 del 23 de diciembre de 2026' }
   };
 
   /* ---------- Tablas del art. 241 ET: [desde UVT, hasta UVT, tarifa, impuesto acumulado en UVT] ---------- */
